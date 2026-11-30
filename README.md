@@ -167,3 +167,11 @@ To deploy ProofStack as a Python Web Service on [Render](https://render.com):
 ## Author
 
 Built by **[ContentbyShanu](https://github.com/ContentbyShanu)**
+
+### How to Test the Live Demo
+Since the live app runs on Render's free tier, the server sleeps after 15 minutes of inactivity and resets the temporary database. If the dashboard appears empty, you can test it in 5 seconds using the pre-loaded repository on the server:
+
+1. Go to **Projects** in the left sidebar.
+2. **Project name:** `Sentinel` *(or `ProofStack`)*
+3. **Local folder path:** `./sentinel` *(or `.` to scan ProofStack itself)*
+4. Click **Add project** and run a scan to explore the live health pulse, dependency graph, and risk reports.
